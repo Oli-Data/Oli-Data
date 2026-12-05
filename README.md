@@ -12,7 +12,7 @@ I'm a data scientist and software builder in Visalia, California. I founded **CO
 
 Built and deployed a study app that turns textbook chapters into flashcards, server-graded exams, and live multiplayer quizzes.
 
-- **AI output checks:** Validate generated study materials and copy flashcard quotes from the extracted source passage. Regression tests cover malformed or truncated model output. A matching source quote does not guarantee a correct answer.
+- **AI output checks:** Validate response structure, requested item counts, and distinct exam choices. The server copies each flashcard’s selected passage directly from the extracted chapter. Regression tests use mocked responses to verify rejection of malformed or truncated output and invalid passage references. A copied passage does not establish that the answer is correct.
 - **Exam and game integrity:** Keep answer keys and grading on the server, make duplicate score submissions safe to retry, and enforce quiz timing on the server over WebSockets.
 - **Deployment:** Moved the SQLite database to persistent storage on Render and verified saved records survived a backend restart.
 
@@ -22,7 +22,7 @@ Built and deployed a study app that turns textbook chapters into flashcards, ser
 
 ### Ookla | California mobile broadband equity
 
-Built a Python pipeline to filter and deduplicate overlapping Ookla mobile speed-test extracts from 2020–2025. Joined tiles to Census geography and documented **56,972 qualifying tile-quarter observations** across the Central Valley, Bay Area, and Southern California.
+Built a Python pipeline over **1,330,789 tile-quarter records** from overlapping 2020–2025 extracts. Required at least 20 speed tests per tile-quarter, deduplicated by quadkey/year/quarter, and joined Census geography to document **56,972 qualifying observations** across the Central Valley, Bay Area, and Southern California.
 
 In the 2022–2024 Central Valley sample, median download speeds were about **119 Mbps in rural areas vs. 186 Mbps in urban areas**. That describes sampled mobile performance, not a causal estimate or a measure of home broadband availability.
 
