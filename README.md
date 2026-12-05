@@ -1,36 +1,36 @@
 # Hi, I'm Christian 👋
 
-I build AI applications and applied machine learning projects, with a focus on useful tools and questions that affect people's lives. I have a **B.S. in Data Science** from Arizona State University and bring a hands-on background in IT troubleshooting.
+I'm a data scientist and software builder in Visalia, California. I founded **CO³ Labs**, where I build AI applications and data workflows. I earned my **B.S. in Data Science, magna cum laude**, from Arizona State University. My Geek Squad background taught me to isolate failures, verify fixes, and explain what changed.
 
-**Open to opportunities in applied ML, AI application development, and Python engineering.**
+**Open to roles in applied AI, machine learning, data science, and Python engineering.**
 
-[Portfolio](https://www.christianolivares.us/) · [LinkedIn](https://www.linkedin.com/in/christian-olivares-rodriguez/) · [Email](mailto:christianolivares@protonmail.com)
+[Portfolio](https://www.christianolivares.us/) · [CO³ Labs](https://co3labs.com/) · [LinkedIn](https://www.linkedin.com/in/christian-olivares-rodriguez/) · [Email](mailto:christianolivares@protonmail.com)
 
 ## Featured projects
 
-### Lumitudy — AI study platform
+### Lumitudy | AI study platform
 
-A deployed web application that turns uploaded PDF, DOCX, and EPUB chapters into flashcards and exams, with live multiplayer quizzes.
+Built and deployed a study app that turns textbook chapters into flashcards, server-graded exams, and live multiplayer quizzes.
 
-- **Application engineering:** document access controls, JWT authentication, WebSocket quiz rooms, and server-side exam grading.
-- **AI integration:** Claude generates study material; the server validates responses and copies source passages directly from the document for flashcard quotes.
-- **Verification:** automated backend and frontend regression tests, with GitHub Actions checks.
+- **AI output checks:** Validate response structure, requested item counts, and distinct exam choices. The server copies each flashcard’s selected passage directly from the extracted chapter. Regression tests use mocked responses to verify rejection of malformed or truncated output and invalid passage references. A copied passage does not establish that the answer is correct.
+- **Exam and game integrity:** Keep answer keys and grading on the server, make duplicate score submissions safe to retry, and enforce quiz timing on the server over WebSockets.
+- **Deployment:** Moved the SQLite database to persistent storage on Render and verified saved records survived a backend restart.
 
-**FastAPI · React · SQLite · WebSockets · Claude API**
+**Python · FastAPI · Next.js · SQLite · WebSockets · GitHub Actions**
 
-[Try Lumitudy](https://lumitudy.vercel.app/) · [Code and setup](https://github.com/Oli-Data/lumitudy)
+[Project overview](https://co3labs.com/projects/lumitudy) · [Code and setup](https://github.com/Oli-Data/lumitudy)
 
-### Ookla — California mobile broadband equity
+### Ookla | California mobile broadband equity
 
-Analyzed Ookla mobile speed-test data from 2020–2025 across the Central Valley, Bay Area, and Southern California. Joined geographic data with Census demographics to examine differences in broadband performance.
+Built a Python pipeline over **1,330,789 tile-quarter records** from overlapping 2020–2025 extracts. Required at least 20 speed tests per tile-quarter, deduplicated by quadkey/year/quarter, and joined Census geography to document **56,972 qualifying observations** across the Central Valley, Bay Area, and Southern California.
 
-In the Central Valley sample for 2022–2024, median mobile download speeds were 119 Mbps in rural areas and 186 Mbps in urban areas. This is an observed difference, not a causal estimate.
+In the 2022–2024 Central Valley sample, median download speeds were about **119 Mbps in rural areas vs. 186 Mbps in urban areas**. That describes sampled mobile performance, not a causal estimate or a measure of home broadband availability.
 
 **Python · GeoPandas · Census ACS · AWS S3 · Matplotlib**
 
 [Analysis, charts, and methodology](https://github.com/Oli-Data/Ookla-Data)
 
-### Chicago — Recorded-arrest classification
+### Chicago | Recorded-arrest classification
 
 Explored a sample of **192,082 crime records** and built a four-layer PyTorch network to classify whether an arrest was recorded.
 
@@ -44,17 +44,12 @@ Explored a sample of **192,082 crime records** and built a four-layer PyTorch ne
 
 ## More work
 
-- [Fraud detection on GCP](https://github.com/Oli-Data/Data-Engineering-Infrastructure-Projects/tree/main/Google%20Cloud%20Project) — an ASU coursework project using PySpark MLlib and Dataproc to compare classifiers on 999,001 transaction records.
-- [Bank marketing classification](https://github.com/Oli-Data/Data-Science-Machine-Learning-Projects/tree/main/Bank%20Marketing%20ML) — experiments comparing models for term-deposit subscription prediction.
+- [Selah](https://co3labs.com/projects/selah): Windows alpha for preparing church livestreams and reviewing the handoff from Facebook Live to OBS.
+- [Fraud detection on GCP](https://github.com/Oli-Data/Data-Engineering-Infrastructure-Projects/tree/main/Google%20Cloud%20Project): ASU coursework comparing classifiers with PySpark MLlib and Dataproc.
+- [Bank marketing classification](https://github.com/Oli-Data/Data-Science-Machine-Learning-Projects/tree/main/Bank%20Marketing%20ML): Model comparisons for term-deposit subscription prediction.
 
 ## Tools I use
 
-- **Languages:** Python, SQL, JavaScript, TypeScript
-- **ML and data:** PyTorch, scikit-learn, PySpark, pandas, NumPy, GeoPandas
-- **Applications:** FastAPI, React, Next.js, WebSockets
-- **Infrastructure:** Linux, CUDA, AWS S3, Google Cloud Dataproc, Vercel, GitHub Actions
-- **Visualization:** Matplotlib, Plotly, Folium, Seaborn, Tableau
-
-## What I'm exploring
-
-Through **CO³ Labs**, my independent research and engineering venture, I'm developing local-LLM agent experiments focused on context management and task execution. This work is in development. I'm interested in making AI systems easier to inspect, evaluate, and use.
+- **Data and ML:** Python, SQL, pandas, GeoPandas, PyTorch, scikit-learn, PySpark
+- **Applications:** FastAPI, Next.js, React, TypeScript, SQLite, WebSockets
+- **Infrastructure and visualization:** GitHub Actions, Render, Vercel, AWS S3, Google Cloud Dataproc, Tableau, Matplotlib
